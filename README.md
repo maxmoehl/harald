@@ -14,7 +14,7 @@ The config can be written in:
 
 Version 1 has been deprecated and is no longer accepted.
 
-See the `examples/` directory for full config examples.
+See the `samples/config/` directory for full config examples.
 
 Config version 2 is structured like this:
 
